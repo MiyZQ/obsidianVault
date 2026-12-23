@@ -2,14 +2,19 @@
 > 安装 Anaconda 来使用 conda 作为其包管理器
 
 ---
+### 添加镜像
+
+进入 [tuna镜像](https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/)复制配置到 ~/.condarc 文件（没有先在 conda 命令行运行 conda config）
+
+### 关闭全局自动进入 base
+
+运行
+`conda config --set auto_activate false`
 
 ### 环境管理
 
-**创建一个名为 "myenv" 的新环境:**
-`conda create --name myenv`
-
 **创建指定版本的环境**：
-`conda create --name myenv python=3.8`
+`conda create --name myenv python=3.12 -y`
 
 以上代码创建一个名为 "myenv" 的新环境，并指定 Python 版本为 3.8
 
